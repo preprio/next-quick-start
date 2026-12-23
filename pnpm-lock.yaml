@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@apollo/client':
-        specifier: ^4.3.9
-        version: 4.3.9(graphql@16.12.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
+        specifier: ^4.3.12
+        version: 4.3.12(graphql@16.12.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)
       eslint-config-next:
         specifier: ^16.5.3
         version: 16.5.3(@typescript-eslint/parser@8.73.0(eslint@9.39.5(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@9.39.5(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
@@ -30,8 +30,8 @@ importers:
 
 packages:
 
-  '@apollo/client@4.3.9':
-    resolution: {integrity: sha512-frItgRgkvKsnoxU+U8aaiZgDw3VNIlkVuGZRfcZ3Qm0pxcmWuTYNWvZhRjoe9HZC0r5pEtHyo2OILHydRqwGzQ==}
+  '@apollo/client@4.3.12':
+    resolution: {integrity: sha512-F8jASAE9F1J+5G89rq3Lsl/8wKOR1jgTxR8Hwryt9ns0FOIMyiNvx216FyQmwg9Ar0pCr267t5oKXGWK24SPnQ==}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
       graphql-ws: ^5.5.5 || ^6.0.3
@@ -1213,8 +1213,8 @@ packages:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
 
-  graphql-tag@2.12.7:
-    resolution: {integrity: sha512-xnE/NFzy+0eIesvAsREJZ284zTl/wYuBAvpsFSDhRGRdRHdnE90M21Q3xAWyYInb0J756c6x0pIQ62+vtvOs1Q==}
+  graphql-tag@2.13.0:
+    resolution: {integrity: sha512-8M0RhYj4TYS3K5e1TfplDa5x4MEHf0/RbXYfG/Y9ltWtaMr6OxFaaAZoEV8sdUadaQMkV9ACEmmLSnxTA8DAPw==}
     engines: {node: '>=10'}
     peerDependencies:
       graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
@@ -1906,14 +1906,14 @@ packages:
 
 snapshots:
 
-  '@apollo/client@4.3.9(graphql@16.12.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
+  '@apollo/client@4.3.12(graphql@16.12.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rxjs@7.8.2)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.12.0)
       '@wry/caches': 1.0.1
       '@wry/equality': 0.5.7
       '@wry/trie': 0.5.0
       graphql: 16.12.0
-      graphql-tag: 2.12.7(graphql@16.12.0)
+      graphql-tag: 2.13.0(graphql@16.12.0)
       optimism: 0.18.1
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -3182,7 +3182,7 @@ snapshots:
 
   gopd@1.2.0: {}
 
-  graphql-tag@2.12.7(graphql@16.12.0):
+  graphql-tag@2.13.0(graphql@16.12.0):
     dependencies:
       graphql: 16.12.0
       tslib: 2.9.1
